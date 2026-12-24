@@ -1,0 +1,7 @@
+Ticket ID,Customer,Issue Category,Priority,Status,Assigned To,Next Action
+TKT-001,Customer A,Delayed Order,High,In Progress,Support,Confirm delivery update
+TKT-002,Customer B,Payment Concern,Urgent,Escalated,Support,Request payment investigation
+TKT-003,Customer C,Wrong Item,High,Resolved,Support,Confirm customer satisfaction
+TKT-004,Customer D,Login Difficulty,Medium,In Progress,Support,Guide customer through troubleshooting
+TKT-005,Customer E,Product Enquiry,Low,Resolved,Support,No further action required
+TKT-006,Customer F,Technical Issue,High,Escalated,Technical Team,Investigate reported error
