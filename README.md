@@ -1,4 +1,4 @@
-Customer Support Portfolio
+**Customer Support Portfolio**
 
 Hi, I'm Jessie! Welcome to my customer support portfolio.
 
